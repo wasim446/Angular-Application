@@ -28,7 +28,7 @@ export class UserList implements OnInit {
       email: ['', [Validators.required, Validators.email]],
       age: [null, Validators.required]
     });
-    // runs when component is initialized after navigation
+    // runs when component is initialized after navigation wasim test
 
   }
 
